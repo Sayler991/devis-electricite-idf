@@ -1,6 +1,6 @@
 (() => {
-  const SUPABASE_URL = "https://rvreusugrtiubqtafgbk.supabase.co";
-  const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_rTrEZB4mivU7kr9IwabvBQ_Q31CFt_1";
+  const SUPABASE_URL = "https://pyrsdktyfialtihnvbdp.supabase.co";
+  const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_1H8_ZMBhHNUgK-O9159yHA_ARcRG4_Z";
   const ENDPOINT = SUPABASE_URL + "/rest/v1/devis_electricite_idf";
 
   const WORK_OPTIONS = {
