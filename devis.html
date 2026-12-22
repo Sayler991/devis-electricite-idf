@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demander un devis gratuit — ÉlecDevis IDF</title>
+  <meta name="description" content="Formulaire de demande de devis gratuit en électricité (et plomberie secondaire) en Île-de-France. Réponse rapide, sans engagement." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="ÉlecDevis IDF - Accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z" fill="#F97316"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          ÉlecDevis IDF
+          <small>Électricité · Île-de-France</small>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+          <a href="services.html">Services</a>
+          <a href="a-propos.html">À propos</a>
+          <a href="avis.html">Avis clients</a>
+          <a href="devis.html" class="active">Contact / Devis</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="devis.html" class="btn btn-primary">Demander un devis</a>
+        <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" aria-label="Menu mobile">
+      <a href="index.html">Accueil</a>
+          <a href="services.html">Services</a>
+          <a href="a-propos.html">À propos</a>
+          <a href="avis.html">Avis clients</a>
+          <a href="devis.html" class="active">Contact / Devis</a>
+      <a href="devis.html" class="btn btn-primary">Demander un devis gratuit</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">Réponse rapide · Sans engagement</div>
+        <h1>Contact &amp; Demande de devis</h1>
+        <p>Décrivez vos travaux d'électricité (ou de plomberie) en Île-de-France. Votre demande est enregistrée immédiatement pour traitement.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="form-layout">
+          
+<div class="form-card" data-reveal>
+  <form class="devis-form" novalidate>
+    <input type="hidden" name="metier" value="electricite" />
+    <div class="hp-field" aria-hidden="true">
+      <label>Ne pas remplir <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+    </div>
+
+    <div class="trade-switch" role="group" aria-label="Choix du corps de métier">
+      <button type="button" class="trade-btn active" data-trade="electricite" aria-pressed="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h7l-1 8 10-12h-7V2z" fill="currentColor"/></svg>
+        Électricité
+      </button>
+      <button type="button" class="trade-btn" data-trade="plomberie" aria-pressed="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.7l5.7 6.3a8 8 0 1 1-11.4 0L12 2.7z"/></svg>
+        Plomberie <span class="badge-sec">Secondaire</span>
+      </button>
+    </div>
+
+    <div class="form-grid">
+      <div class="field field-full">
+        <label for="type_travaux">Type de travaux <span>*</span></label>
+        <select id="type_travaux" name="type_travaux" required>
+          <option value="">Sélectionnez le type de travaux...</option>
+        </select>
+      </div>
+
+      <div class="field field-full">
+        <label for="description">Description de votre besoin <span>*</span></label>
+        <textarea id="description" name="description" required placeholder="Ex. : Remplacement d'un tableau électrique ancien dans un appartement 3 pièces, ajout de 4 prises, ou panne sur le circuit cuisine..."></textarea>
+      </div>
+
+      <div class="field">
+        <label for="ville_ou_cp">Ville ou code postal (Île-de-France) <span>*</span></label>
+        <input id="ville_ou_cp" name="ville_ou_cp" type="text" required placeholder="Ex. : Paris 75015, Nanterre 92000" />
+      </div>
+
+      <div class="field">
+        <label for="delai_souhaite">Délai souhaité <span>*</span></label>
+        <select id="delai_souhaite" name="delai_souhaite" required>
+          <option value="">Choisissez un délai...</option>
+          <option value="Urgent (sous 24 à 48 h)">Urgent (sous 24 à 48 h)</option>
+          <option value="Cette semaine">Cette semaine</option>
+          <option value="Dans le mois">Dans le mois</option>
+          <option value="Projet à planifier (devis comparatif)">Projet à planifier (devis comparatif)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="nom">Nom et prénom (ou société) <span>*</span></label>
+        <input id="nom" name="nom" type="text" required autocomplete="name" placeholder="Votre nom" />
+      </div>
+
+      <div class="field">
+        <label for="telephone">Téléphone <span>*</span></label>
+        <input id="telephone" name="telephone" type="tel" required autocomplete="tel" placeholder="06 00 00 00 00" />
+      </div>
+
+      <div class="field field-full">
+        <label for="email">Adresse e-mail <span>*</span></label>
+        <input id="email" name="email" type="email" required autocomplete="email" placeholder="vous@exemple.fr" />
+      </div>
+
+      <div class="field field-full">
+        <label class="consent-row">
+          <input type="checkbox" name="consentement" required />
+          <span>J'accepte d'être recontacté par téléphone ou par e-mail pour le traitement de ma demande de devis et la mise en relation avec un artisan partenaire en Île-de-France. <a href="mentions-legales.html#confidentialite" style="color:var(--blue-600); text-decoration:underline;">En savoir plus</a>.</span>
+        </label>
+      </div>
+
+      <div class="field field-full">
+        <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Envoyer ma demande de devis gratuite</button>
+      </div>
+    </div>
+
+    <div class="form-status" role="status" aria-live="polite"></div>
+  </form>
+</div>
+
+          <aside class="aside-card" data-reveal>
+            <h3>Ce qui se passe après l'envoi</h3>
+            <p>Votre demande est enregistrée en toute sécurité et consultée par notre équipe afin d'identifier un artisan disponible dans votre secteur.</p>
+            <ul class="aside-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Confirmation immédiate</strong> à l'écran dès l'enregistrement.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Zone couverte</strong> : 75, 77, 78, 91, 92, 93, 94 et 95.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Priorité aux urgences</strong> indiquées dans le délai souhaité.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Données confidentielles</strong> : jamais revendues à des tiers hors traitement de votre devis.</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">ÉlecDevis IDF</div>
+          <p style="margin:0; font-size:0.92rem; max-width:38ch;">
+            Service gratuit de demande de devis en électricité pour particuliers et petites entreprises en Île-de-France (75, 77, 78, 91, 92, 93, 94, 95). Service secondaire en plomberie disponible sur demande.
+          </p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html">Services électricité &amp; plomberie</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="avis.html">Avis clients</a></li>
+            <li><a href="devis.html">Demander un devis</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Informations légales</h4>
+          <ul class="footer-links">
+            <li><a href="mentions-legales.html">Mentions légales</a></li>
+            <li><a href="mentions-legales.html#confidentialite">Politique de confidentialité</a></li>
+            <li><a href="devis.html">Formulaire de contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ÉlecDevis IDF — Tous droits réservés.</span>
+        <span>Demande de devis gratuite et sans engagement · Île-de-France</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+  <script src="assets/form.js" defer></script>
+</body>
+</html>
